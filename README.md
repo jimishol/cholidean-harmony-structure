@@ -157,7 +157,7 @@ If you prefer a no‑audio mode, you can still set `M.backend = "null"`.
 **Known Issues:**
 
 - **Line‑buffered output isn’t working**:  
-  FluidSynth’s note‑on/off events arrive in batches under Windows; see [issue #4](https://github.com/jimishol/cholidean-harmony-structure/issues/4). Fir this, instead of `fluidsynth`, use `udpMidi` backend.
+  FluidSynth’s note‑on/off events arrive in batches under Windows; see [issue #4](https://github.com/jimishol/cholidean-harmony-structure/issues/4). For this, instead of `fluidsynth`, use `udpMidi` backend.
 
 - **Restart‑on‑exit disabled**:  
   The batch wrapper doesn’t propagate non‑zero exit codes, so automatic restart on exit code 42 is unavailable.
